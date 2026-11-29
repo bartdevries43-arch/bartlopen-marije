@@ -1,9 +1,9 @@
 /* Eenvoudige offline-cache voor Run Coach. Verhoog CACHE bij elke update. */
-const CACHE = "runcoach-marije-v2-tw-kop-tr";
+const CACHE = "runcoach-marije-v2-tw-kop-tr-d6";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=2-tw-kop-tr",
+  "./styles.css?v=d6", "./decor.svg",
   "./app.js?v=2-tw-kop-tr",
   "./coach.jpg",
   "./icon-192.png",
