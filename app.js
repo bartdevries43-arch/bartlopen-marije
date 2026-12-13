@@ -248,7 +248,7 @@ const PLAN = [
       "4× 20 sec soepel versnellen",
       "Speel zaterdag liever een halve wedstrijd, of sla hem over",
     ] }),
-    zo({ zone: "lang", km: 21.1, kind: "Tussendoel", title: "🎯 Halve afstand: 21,1 km", goal: "Zondag 10 januari · halverwege je schema", why: "Halverwege je schema loop je voor het eerst de halve afstand. Rustig, zonder tijd. Lukt dit, dan weet je dat je opbouw werkt. Het is ook je eerlijke checkpoint: gaat dit erg zwaar, dan bespreken we samen of 14 maart haalbaar blijft of dat de halve marathon een slimmer doel is.", blocks: [
+    zo({ zone: "lang", km: 21.1, kind: "Tussendoel", title: "🎯 Halve afstand: 21,1 km", countdown: "halve afstand van 21,1 km", goal: "Zondag 10 januari · halverwege je schema", why: "Halverwege je schema loop je voor het eerst de halve afstand. Rustig, zonder tijd. Lukt dit, dan weet je dat je opbouw werkt. Het is ook je eerlijke checkpoint: gaat dit erg zwaar, dan bespreken we samen of 14 maart haalbaar blijft of dat de halve marathon een slimmer doel is.", blocks: [
       "21,1 km rustig, net als je andere lange zondagen",
       "Eet elke 30 tot 40 min iets en drink regelmatig",
       "Wandelen bij een drinkmoment mag gewoon",
@@ -707,7 +707,7 @@ function raceTarget() {
 function raceInfo() {
   const { rs, date, allesGelopen } = raceTarget();
   const days = Math.round((new Date(date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-  return { days: allesGelopen ? -1 : days, name: rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
+  return { days: allesGelopen ? -1 : days, name: rs.countdown || rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
 }
 
 const NL_DAG = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
